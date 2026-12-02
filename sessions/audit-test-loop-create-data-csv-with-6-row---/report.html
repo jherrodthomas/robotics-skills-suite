@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pump Flow Report</title>
+  <style>
+    body { margin: 0; padding: 2rem 1rem; font: 1rem/1.5 system-ui, sans-serif; color: #152c3e; background: #f0f5f8; }
+    main { max-width: 48rem; margin: auto; }
+    h1 { margin-bottom: 0.25rem; }
+    dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr)); gap: 1rem; }
+    dl div { padding: 1rem; background: #fff; border: 1px solid #d2e1e9; border-radius: 0.65rem; }
+    dt { font-weight: 600; }
+    dd { margin: 0.25rem 0 0; font-size: 1.5rem; font-variant-numeric: tabular-nums; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Pump Flow Report</h1>
+    <p>Summary of six readings from <code>data.csv</code>.</p>
+    <dl>
+      <div><dt>Mean flow</dt><dd>15.00 L/min</dd></div>
+      <div><dt>Max flow</dt><dd>20.00 L/min</dd></div>
+      <div><dt>Min flow</dt><dd>10.00 L/min</dd></div>
+    </dl>
+  </main>
+</body>
+</html>
